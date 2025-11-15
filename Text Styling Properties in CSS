@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Text Styling Project</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <h1 id="shadow-text">My Cool Heading Text</h1>
+    
+    <p class="big-centered">
+        This paragraph is centered on the page and has a different font style!
+    </p>
+
+    <p id="decorated-text">
+        This text will have a fun colored line underneath it.
+    </p>
+
+</body>
+</html>
